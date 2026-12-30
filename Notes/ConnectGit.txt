@@ -1,0 +1,9 @@
+# 깃 연결
+git config --global user.name oNERUo
+git config --global user.email "bollbbang2@gmail.com"
+git config --global init.defaultBranch main
+git config --global core.autocrlf true
+git config --global core.quotepath false
+git init
+
+

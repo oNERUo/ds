@@ -1,0 +1,10 @@
+# 파이썬
+
+파이썬 파일 실행 명령어
+python 파일이름
+
+파이썬 버전확인
+pip list
+
+파이썬 가상환경 생성
+python -m venv .venv
