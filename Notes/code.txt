@@ -1,0 +1,27 @@
+not in
+    손 = ["가위", "바위", "보"]
+    "묵" not in 손     # True  (없음)
+    "가위" not in 손   # False (있음)
+
+f-string
+    name = "민수"
+    score = 88.5
+    print(f"이름: {name} | 점수: {score}")
+    # 이름: 민수 | 점수: 88.5
+
+!r (f-string)
+    나 = "가위 "
+    print(f"입력: {나}")    # 입력: 가위 
+    print(f"입력: {나!r}")  # 입력: '가위 '   <-- 뒤쪽 공백이 딱 보임!
+
+continue
+    for i in range(1, 5):
+        if i == 2:
+            continue
+        print(i)
+    # 출력: 1, 3, 4  (2만 건너뜀)
+
+random.choice()
+    import random   <-- 필수
+    손 = ["가위", "바위", "보"]
+    컴 = random.choice(손)
