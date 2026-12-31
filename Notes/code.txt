@@ -22,6 +22,8 @@ continue
     # 출력: 1, 3, 4  (2만 건너뜀)
 
 random.choice()
-    import random   <-- 필수
-    손 = ["가위", "바위", "보"]
-    컴 = random.choice(손)
+
+strip
+    strip()	    양쪽 끝에서 제거	        "hi"
+    lstrip()	왼쪽(앞) 끝에서만 제거	    "hi  "
+    rstrip()	오른쪽(뒤) 끝에서만 제거	"  hi"
